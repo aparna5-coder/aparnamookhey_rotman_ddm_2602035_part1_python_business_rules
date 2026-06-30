@@ -1,0 +1,118 @@
+Sample complete run of the Python Business Rules Engine
+
+Python Business Rules Engine
+1. Customer profile and financial summary
+2. Product billing calculator
+3. Loan eligibility decision
+4. Campaign eligibility
+5. Exit
+Enter your choice (1-5): 1
+Customer name: Asha Mehta
+Age: 35
+City: Mumbai
+Monthly income: 120000
+Monthly expenses: 45000
+Existing EMI amount: 15000
+Credit score (300-900): 780
+Customer segment (Standard/Premium/Enterprise): Premium
+
+Customer Profile Summary
+Name: Asha Mehta
+Age: 35
+City: Mumbai
+Segment: Premium
+Monthly income: Rs. 120,000.00
+Monthly expenses: Rs. 45,000.00
+Existing EMI: Rs. 15,000.00
+Credit score: 780
+Monthly savings: Rs. 60,000.00
+Savings percentage: 50.00%
+EMI-to-income ratio: 12.50%
+Risk category: Low Risk
+Customer value category: Medium Value
+
+Python Business Rules Engine
+1. Customer profile and financial summary
+2. Product billing calculator
+3. Loan eligibility decision
+4. Campaign eligibility
+5. Exit
+Enter your choice (1-5): 2
+Product name: Laptop
+Product category: Electronics
+Quantity: 2
+Unit price: 55000
+Discount percentage (0-100): 10
+GST percentage: 18
+Delivery charge: 500
+
+Product Billing Summary
+Product: Laptop
+Category: Electronics
+Quantity: 2
+Unit price: Rs. 55,000.00
+Gross amount: Rs. 110,000.00
+Discount amount: Rs. 11,000.00
+Amount after discount: Rs. 99,000.00
+GST amount: Rs. 17,820.00
+Delivery charge applied: Rs. 0.00 (waived)
+Final payable amount: Rs. 116,820.00
+
+Python Business Rules Engine
+1. Customer profile and financial summary
+2. Product billing calculator
+3. Loan eligibility decision
+4. Campaign eligibility
+5. Exit
+Enter your choice (1-5): 3
+Customer name: Rohan Iyer
+Age: 42
+City: Pune
+Monthly income: 90000
+Monthly expenses: 35000
+Existing EMI amount: 18000
+Credit score (300-900): 710
+Customer segment (Standard/Premium/Enterprise): Standard
+Requested loan amount: 600000
+
+Loan Eligibility Decision
+Customer: Rohan Iyer
+Requested loan amount: Rs. 600,000.00
+Savings percentage: 41.11%
+EMI-to-income ratio: 20.00%
+Decision: Manual Review Required
+Reason: Credit score is acceptable, but savings or EMI capacity needs manual verification.
+
+Python Business Rules Engine
+1. Customer profile and financial summary
+2. Product billing calculator
+3. Loan eligibility decision
+4. Campaign eligibility
+5. Exit
+Enter your choice (1-5): 4
+Customer name: Meera Rao
+Age: 39
+City: Bengaluru
+Monthly income: 180000
+Monthly expenses: 65000
+Existing EMI amount: 25000
+Credit score (300-900): 820
+Customer segment (Standard/Premium/Enterprise): Enterprise
+
+Campaign Eligibility
+Customer: Meera Rao
+Segment: Enterprise
+City: Bengaluru
+Savings percentage: 50.00%
+Customer value category: High Value
+Campaign group: Premium Upsell Campaign
+Reason: High-value Premium or Enterprise customer is suitable for premium upgrades.
+
+Python Business Rules Engine
+1. Customer profile and financial summary
+2. Product billing calculator
+3. Loan eligibility decision
+4. Campaign eligibility
+5. Exit
+Enter your choice (1-5): 5
+Thank you for using the Business Rules Engine.
